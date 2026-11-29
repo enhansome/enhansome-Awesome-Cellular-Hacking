@@ -161,7 +161,7 @@
                 "open_issues": 0,
                 "owner": "PentHertz",
                 "repo": "OpenBTS",
-                "stars": 325,
+                "stars": 326,
                 "topics": [
                   "gprs",
                   "gsm",
@@ -242,7 +242,7 @@
                 "open_issues": 0,
                 "owner": "PentHertz",
                 "repo": "OpenBTS",
-                "stars": 325,
+                "stars": 326,
                 "topics": [
                   "gprs",
                   "gsm",
@@ -323,10 +323,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T02:48:01Z",
-                "open_issues": 137,
+                "open_issues": 160,
                 "owner": "free5gc",
                 "repo": "free5gc",
-                "stars": 2383,
+                "stars": 2384,
                 "topics": [
                   "3gpp",
                   "5g",
@@ -362,11 +362,11 @@
                 "id": 80611216,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T07:27:13Z",
-                "open_issues": 367,
+                "last_commit": "2026-11-29T08:18:53Z",
+                "open_issues": 396,
                 "owner": "open5gs",
                 "repo": "open5gs",
-                "stars": 2822,
+                "stars": 2823,
                 "topics": [
                   "3gpp",
                   "4g",
@@ -405,7 +405,7 @@
                 "open_issues": 223,
                 "owner": "Nuand",
                 "repo": "bladeRF",
-                "stars": 1384,
+                "stars": 1385,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:40:33.113Z"
@@ -451,10 +451,10 @@
                 "language": "Rust",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-24T20:06:56Z",
-                "open_issues": 107,
+                "open_issues": 108,
                 "owner": "EFForg",
                 "repo": "rayhunter",
-                "stars": 6096,
+                "stars": 6097,
                 "topics": []
               },
               "first_seen": "2026-08-29T04:20:06.855Z"
@@ -704,7 +704,7 @@
                 "open_issues": 26,
                 "owner": "SysSec-KAIST",
                 "repo": "LTESniffer",
-                "stars": 2259,
+                "stars": 2258,
                 "topics": [
                   "cellular",
                   "lte",
@@ -773,7 +773,7 @@
                 "open_issues": 60,
                 "owner": "SigPloiter",
                 "repo": "SigPloit",
-                "stars": 409,
+                "stars": 408,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:40:33.113Z"
@@ -1167,7 +1167,7 @@
                 "id": 49863805,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T14:14:25Z",
+                "last_commit": "2026-11-29T05:53:31Z",
                 "open_issues": 1,
                 "owner": "osmocom",
                 "repo": "pysim",
@@ -1209,10 +1209,10 @@
                 "language": "Rust",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-24T20:06:56Z",
-                "open_issues": 107,
+                "open_issues": 108,
                 "owner": "EFForg",
                 "repo": "rayhunter",
-                "stars": 6096,
+                "stars": 6097,
                 "topics": []
               },
               "first_seen": "2026-08-29T04:20:06.855Z"
@@ -1326,7 +1326,7 @@
                 "open_issues": 60,
                 "owner": "SigPloiter",
                 "repo": "SigPloit",
-                "stars": 409,
+                "stars": 408,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:40:33.113Z"
@@ -1479,7 +1479,7 @@
                 "open_issues": 0,
                 "owner": "onehouwong",
                 "repo": "Cellular-Security-Papers",
-                "stars": 205,
+                "stars": 207,
                 "topics": [
                   "5g",
                   "cellular",
@@ -1583,11 +1583,11 @@
                 "id": 80611216,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T07:27:13Z",
-                "open_issues": 367,
+                "last_commit": "2026-11-29T08:18:53Z",
+                "open_issues": 396,
                 "owner": "open5gs",
                 "repo": "open5gs",
-                "stars": 2822,
+                "stars": 2823,
                 "topics": [
                   "3gpp",
                   "4g",
@@ -1615,11 +1615,11 @@
                 "id": 80611216,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T07:27:13Z",
-                "open_issues": 367,
+                "last_commit": "2026-11-29T08:18:53Z",
+                "open_issues": 396,
                 "owner": "open5gs",
                 "repo": "open5gs",
-                "stars": 2822,
+                "stars": 2823,
                 "topics": [
                   "3gpp",
                   "4g",
@@ -1648,10 +1648,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T02:48:01Z",
-                "open_issues": 137,
+                "open_issues": 160,
                 "owner": "free5gc",
                 "repo": "free5gc",
-                "stars": 2383,
+                "stars": 2384,
                 "topics": [
                   "3gpp",
                   "5g",
@@ -1688,10 +1688,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T02:48:01Z",
-                "open_issues": 137,
+                "open_issues": 160,
                 "owner": "free5gc",
                 "repo": "free5gc",
-                "stars": 2383,
+                "stars": 2384,
                 "topics": [
                   "3gpp",
                   "5g",
@@ -1728,7 +1728,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T20:42:46Z",
-                "open_issues": 44,
+                "open_issues": 45,
                 "owner": "openairinterface",
                 "repo": "oai-cn5g-amf",
                 "stars": 2,
@@ -1751,7 +1751,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-03T11:00:25Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "openairinterface",
                 "repo": "oai-cn5g-udm",
                 "stars": 0,
@@ -1771,7 +1771,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:50:23.452Z",
+    "last_updated": "2026-11-29T08:37:20.780Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-Cellular-Hacking",
@@ -1783,7 +1783,7 @@
       "open_issues": 0,
       "owner": "W00t3k",
       "repo": "Awesome-Cellular-Hacking",
-      "stars": 4153,
+      "stars": 4155,
       "topics": [
         "eviltwin",
         "gsm",
